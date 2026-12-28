@@ -18,7 +18,7 @@ Technology choices and the reasons for them. Product behaviour is in [product.md
 | Styles | SCSS, with colours, fonts and spacing in CSS variables | Angular already isolates each component's styles; variables keep the design consistent and make a dark theme easy to add |
 | Unit tests | Vitest | Problem templates, answer checking and gap rules |
 | End-to-end tests | Playwright | The learner's whole path through a lesson |
-| Code quality | Prettier, ESLint, commitlint, Husky with lint-staged | Problems are caught before code reaches GitHub |
+| Code quality | Prettier, ESLint, Stylelint, commitlint, Husky with lint-staged | Problems are caught before code reaches GitHub |
 | Local database | PostgreSQL in Docker | Same setup on any computer |
 
 ## Repository

@@ -59,7 +59,7 @@ Git hooks, run by Husky on your computer:
 
 | When | What | Tool |
 |---|---|---|
-| Every commit | Formatting and linter, for the committed files | lint-staged with Prettier and ESLint |
+| Every commit | Formatting and linters, for the committed files | lint-staged with Prettier, ESLint and Stylelint |
 | Every commit | Message format | commitlint |
 | Every push | Branch name; `main` is blocked too | `.husky/pre-push` |
 | Every push | Unit tests | `npm test` |
@@ -67,7 +67,7 @@ Git hooks, run by Husky on your computer:
 GitHub Actions, on every pull request (planned):
 
 - Commit messages and branch name again, because hooks can be skipped with `--no-verify`.
-- Formatting, linter, tests and build.
+- Formatting, linters, tests and build.
 - Pull request title: same format as a commit message.
 - Pull request description: "Description", "Changes" and "How to Test" are filled in, an issue is linked or "No issue" is written (not for `feat`), the checklist is checked, and there is a screenshot if files in `client` changed, or "Not needed". Checked again when the description is edited.
 
@@ -85,6 +85,8 @@ Run these in the root folder:
 | `npm test -w client` | Runs the client tests again after every change |
 | `npm run lint` | Finds problems in the code |
 | `npm run lint:fix` | Fixes the problems ESLint can fix |
+| `npm run lint:scss` | Finds problems in styles, including the order of properties |
+| `npm run lint:scss:fix` | Fixes the problems Stylelint can fix |
 | `npm run format:check` | Checks formatting |
 | `npm run format` | Fixes formatting |
 

@@ -64,15 +64,14 @@ Git hooks, run by Husky on your computer:
 | Every push | Branch name; `main` is blocked too | `.husky/pre-push` |
 | Every push | Unit tests | `npm test` |
 
-GitHub Actions, on every pull request and every push to `main`:
+GitHub Actions:
 
-- Formatting, linters, unit and end-to-end tests, and the build of the client and the server.
+| When | What | File |
+|---|---|---|
+| Every pull request and every push to `main` | Formatting, linters, unit and end-to-end tests, and the build of the client and the server | `checks.yml` |
+| Every pull request, and again when it is edited | Commit messages, pull request title and branch name | `pull-request.yml` |
 
-Planned for pull requests:
-
-- Commit messages and branch name again, because hooks can be skipped with `--no-verify`.
-- Pull request title: same format as a commit message.
-- Pull request description: "Description", "Changes" and "How to Test" are filled in, an issue is linked or "No issue" is written (not for `feat`), the checklist is checked, and there is a screenshot if files in `client` changed, or "Not needed". Checked again when the description is edited.
+The description is not checked automatically: fill in the template by hand.
 
 Every check must pass before merging.
 

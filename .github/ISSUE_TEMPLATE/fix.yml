@@ -1,0 +1,44 @@
+name: Bug
+description: Something works incorrectly.
+title: 'fix: '
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: What Happens
+      description: What goes wrong?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What Should Happen
+      description: What did you expect instead?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can someone else see the problem?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Page, browser, phone or computer. Add a screenshot if it helps.
+      placeholder: Write here...
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: How will we know the bug is fixed? Include a test that fails without the fix.
+      value: '- [ ] '
+    validations:
+      required: true

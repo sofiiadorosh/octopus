@@ -1,0 +1,28 @@
+name: Tests
+description: Tests for behaviour that already exists.
+title: 'test: '
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is not tested now, and what could break unnoticed?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: List the required work.
+      value: '- [ ] '
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Which cases must be covered?
+      value: '- [ ] '
+    validations:
+      required: true

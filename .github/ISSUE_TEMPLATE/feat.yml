@@ -1,0 +1,36 @@
+name: Feature
+description: Something new for the learner.
+title: 'feat: '
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What can the learner not do now, and why does it matter?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: List the required work.
+      value: '- [ ] '
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What must work when the feature is done? Include tests and documents.
+      value: '- [ ] '
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of Scope
+      description: What is left for later?
+      placeholder: Write here...
+    validations:
+      required: false

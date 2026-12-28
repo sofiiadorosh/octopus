@@ -1,0 +1,28 @@
+name: Refactoring
+description: Better code, same behaviour.
+title: 'refactor: '
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is hard to read, change or test now?
+      placeholder: Write here...
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: List the required work.
+      value: '- [ ] '
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: How will we know the code is better and the behaviour is the same?
+      value: '- [ ] '
+    validations:
+      required: true

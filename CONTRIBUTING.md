@@ -4,7 +4,7 @@ How work is done in this repository.
 
 ## Workflow
 
-1. **Issue.** Every feature starts as a GitHub issue with a checklist of what must be done.
+1. **Issue.** Every feature starts as a GitHub issue. Choose the form for the type of work; the types are the same as for commits. Small changes of other types can skip the issue.
 2. **Branch.** Create a new branch from an up-to-date `main`.
 3. **Commits.** Small commits, each with one purpose.
 4. **Pull request.** Every change reaches `main` through a pull request, documents included.
@@ -14,7 +14,7 @@ One pull request does one thing. Split a large feature into several.
 
 ## When a feature is done
 
-- Every item in the issue's checklist is done and checked.
+- Every item in the issue's Tasks and Acceptance Criteria is done and checked.
 - The documents in `docs` match the new behaviour.
 
 ## Branch names
@@ -45,9 +45,13 @@ Example: `feat: show hints one at a time`
 
 GitHub fills in a template for every new pull request:
 
-- **What changed:** what was done and why, in a few sentences.
-- **Issue:** `Closes #12`, so the issue closes by itself after merging.
+- **Description:** what was changed and why, with `Closes #12`, so the issue closes by itself after merging. Small changes can say "No issue", but a `feat` always has one.
+- **Changes:** a list of the main changes.
+- **How to Test:** steps to verify the changes.
+- **Checklist:** what only a person can confirm. Check every item before merging; an item that does not apply counts as done.
 - **Screenshots:** phone and desktop, when the interface changes. Otherwise write "Not needed".
+
+The pull request title follows the same format as a commit message.
 
 ## Automatic checks
 
@@ -64,7 +68,8 @@ GitHub Actions, on every pull request (planned):
 
 - Commit messages and branch name again, because hooks can be skipped with `--no-verify`.
 - Formatting, linter, tests and build.
-- Pull request description: "What changed" is filled in, an issue is linked, and there is a screenshot if files in `client` changed, or "Not needed". Checked again when the description is edited.
+- Pull request title: same format as a commit message.
+- Pull request description: "Description", "Changes" and "How to Test" are filled in, an issue is linked or "No issue" is written (not for `feat`), the checklist is checked, and there is a screenshot if files in `client` changed, or "Not needed". Checked again when the description is edited.
 
 Every check must pass before merging.
 

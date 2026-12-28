@@ -10,9 +10,16 @@
   "engines": {
     "node": ">=24"
   },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
   "workspaces": [
     "contracts",
     "server",
     "client"
-  ]
+  ],
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
 }

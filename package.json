@@ -15,7 +15,8 @@
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "npm test --workspaces --if-present -- --watch=false"
   },
   "workspaces": [
     "contracts",

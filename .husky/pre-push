@@ -1,0 +1,12 @@
+branch=$(git branch --show-current)
+pattern='^(feat|fix|docs|test|refactor|style|chore)/[a-z0-9]+(-[a-z0-9]+)*$'
+
+if ! echo "$branch" | grep -Eq "$pattern"; then
+  echo "Cannot push branch \"$branch\"."
+  echo "Use a branch named type/short-description, for example feat/lesson-practice."
+  echo "Create it with: git switch -c feat/lesson-practice"
+  echo "Or rename this one with: git branch -m feat/lesson-practice"
+  exit 1
+fi
+
+npm test

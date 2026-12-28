@@ -15,6 +15,8 @@
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
+    "lint:scss": "stylelint \"**/*.scss\"",
+    "lint:scss:fix": "stylelint \"**/*.scss\" --fix",
     "prepare": "husky",
     "test": "npm test --workspaces --if-present -- --watch=false"
   },
@@ -33,6 +35,9 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard-scss": "^18.0.0",
     "typescript-eslint": "^8.77.0"
   },
   "lint-staged": {
@@ -40,6 +45,10 @@
       "eslint --fix",
       "prettier --write"
     ],
-    "*.{mjs,json,scss,yml}": "prettier --write"
+    "*.scss": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.{mjs,json,yml}": "prettier --write"
   }
 }

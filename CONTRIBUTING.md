@@ -51,17 +51,37 @@ GitHub fills in a template for every new pull request:
 
 ## Automatic checks
 
-These are added together with the project skeleton. Until then, follow the rules by hand.
+Git hooks, run by Husky on your computer:
 
-| What | When | Tool |
+| When | What | Tool |
 |---|---|---|
-| Commit message format | On every commit | commitlint, run by a Husky git hook |
-| Branch name format | On every push | A short script, run by a Husky git hook |
-| Commit messages and branch name again | On every pull request | GitHub Actions, because local hooks can be skipped |
-| Pull request description: "What changed" is filled in, an issue is linked, and there is a screenshot if files in `client` changed, or "Not needed" | On every pull request, and again when the description is edited | GitHub Actions |
-| Formatting, linter, tests, build | On every pull request | GitHub Actions |
+| Every commit | Formatting and linter, for the committed files | lint-staged with Prettier and ESLint |
+| Every commit | Message format | commitlint |
+| Every push | Branch name; `main` is blocked too | `.husky/pre-push` |
+| Every push | Unit tests | `npm test` |
+
+GitHub Actions, on every pull request (planned):
+
+- Commit messages and branch name again, because hooks can be skipped with `--no-verify`.
+- Formatting, linter, tests and build.
+- Pull request description: "What changed" is filled in, an issue is linked, and there is a screenshot if files in `client` changed, or "Not needed". Checked again when the description is edited.
 
 Every check must pass before merging.
+
+## Commands
+
+Run these in the root folder:
+
+| Command | What it does |
+|---|---|
+| `npm install` | Installs packages and turns on the git hooks |
+| `npm start -w client` | Starts the website at http://localhost:4200 |
+| `npm test` | Runs all unit tests once |
+| `npm test -w client` | Runs the client tests again after every change |
+| `npm run lint` | Finds problems in the code |
+| `npm run lint:fix` | Fixes the problems ESLint can fix |
+| `npm run format:check` | Checks formatting |
+| `npm run format` | Fixes formatting |
 
 ## Working with AI
 

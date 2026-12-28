@@ -30,7 +30,7 @@ Later stages add a placement test, school mathematics for grades 7-11, applied m
 ```
 octopus/
   client/      Angular website
-  server/      NestJS server (planned)
+  server/      NestJS server
   contracts/   types shared by both (planned)
   docs/        product, content, technology and design documents
 ```

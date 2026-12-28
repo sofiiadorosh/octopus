@@ -80,9 +80,12 @@ Run these in the root folder:
 | Command | What it does |
 |---|---|
 | `npm install` | Installs packages and turns on the git hooks |
-| `npm start -w client` | Starts the website at http://localhost:4200 |
+| `npm run dev:client` | Starts the website at http://localhost:4200 |
+| `npm run dev:server` | Starts the server at http://localhost:3000 |
 | `npm test` | Runs all unit tests once |
-| `npm test -w client` | Runs the client tests again after every change |
+| `npm run test:client` | Runs the client tests again after every change |
+| `npm run test:server` | Runs the server tests again after every change |
+| `npm run test:e2e` | Runs the end-to-end tests, for now only for the server |
 | `npm run lint` | Finds problems in the code |
 | `npm run lint:fix` | Fixes the problems ESLint can fix |
 | `npm run lint:scss` | Finds problems in styles, including the order of properties |

@@ -1,0 +1,18 @@
+{
+  "name": "octopus",
+  "private": true,
+  "description": "A website for learning mathematics at your own pace. It finds the gaps in what you know, explains them simply, and guides you step by step.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sofiiadorosh/octopus.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "contracts",
+    "server",
+    "client"
+  ]
+}

@@ -15,7 +15,7 @@ Technology choices and the reasons for them. Product behaviour is in [product.md
 | Calculating | math.js | Exact fractions, so 1/2, 2/4 and 0.5 compare as equal |
 | Sign-in | Google only at first | No passwords to store or reset, no emails to send. Add email sign-in later for people without Google. |
 | Interface | Our own components and our own design | No ready-made UI library |
-| Styles | SCSS, with colours, fonts and spacing in CSS variables | Angular already isolates each component's styles; variables keep the design consistent and make a dark theme easy to add |
+| Styles | SCSS, with colours in CSS variables, and fonts and spacing in SCSS variables | Angular already isolates each component's styles; variables keep the design consistent, and CSS variables make a dark theme easy to add |
 | Unit tests | Vitest | Problem templates, answer checking and gap rules |
 | End-to-end tests | Playwright | The learner's whole path through a lesson |
 | Code quality | Prettier, ESLint, Stylelint, commitlint, Husky with lint-staged | Problems are caught before code reaches GitHub |

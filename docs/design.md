@@ -28,13 +28,23 @@ Signing in with Google is a button, not a separate screen.
 | Text | `#15171c` |
 | Text on the accent colour | `#ffffff` |
 | Secondary text | `#555a63` |
-| Accent: main buttons, progress, current lesson | `#2140e8` |
-| Light accent: unknown part of a picture | `#e4e8ff` |
+| Accent: main buttons, progress, current lesson | `#2563eb` |
+| Light accent: unknown part of a picture | `#bfdbfe` |
 | Correct answer, mastered lesson | `#1b7a3d`, always with an icon |
 | Gap | `#a84300`, always with an icon |
 | Locked lesson | `#666b74`, always with an icon |
 | Lines | `#e6e7ea` |
 | Font | Manrope, which supports English and Ukrainian |
+
+Additional blues: `#f0f9ff`, `#60a5fa` and `#1e3a8a`.
+
+| Text size | Font size / line height |
+|---|---|
+| Small | 16 / 24px |
+| Main | 20 / 28px |
+| Small heading | 24 / 32px |
+| Heading | 32 / 40px |
+| Main heading | 40 / 48px |
 
 - **4px grid.** Spacing, element heights, line heights and corner radii are multiples of 4px. Font sizes and 1-2px borders are exempt.
 - One main button per screen, in the accent colour.

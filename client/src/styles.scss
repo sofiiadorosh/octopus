@@ -1,2 +1,12 @@
 @use './styles/fonts';
+@use './styles/colors';
 @use './styles/reset';
+@use './styles/variables' as *;
+
+body {
+  font-family: $font-family-manrope;
+  font-size: $font-size-md;
+  line-height: calc($line-height-md / $font-size-md);
+  color: $color-gray-900;
+  background-color: $color-white;
+}
